@@ -1,7 +1,6 @@
 # Herrcht
 
-> **Status: Temporarily Paused**  
-> Development is currently paused for a few days while the maintainer focuses on portfolio projects. Active development will resume with the **v0.5.0** cycle (documentation consolidation and the new web client architecture).
+> **Status: active**  
 
 **Herrcht** is an open-source, self-hosted asynchronous multiplayer strategy and civilization management game (MMORTS) inspired by classics such as Ikariam and OGame.
 
